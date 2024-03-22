@@ -13,5 +13,3 @@
 | POST | /v1/tokens/authentication | Generate a new authentication token |
 | POST | /v1/tokens/password-reset | Generate a new password-reset token |
 | GET | /debug/vars | Display application metrics |
-| POST | /v1/users/:id/watchlist | Create a new watchlist |
-| GET | /v1/users/:id/watchlist/:id | Show the details of a user's specific watchlist |
